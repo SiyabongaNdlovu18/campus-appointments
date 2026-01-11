@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Student Dashboard</h1>
+    <form id="appointmentForm">
+        <h3>Book Appointment</h3>
+        <input type="date" id="date" required>
+        <input type="time" id="time" required>
+        <input type="file" id="proof_registration">
+        <input type="file" id="proof_residence">
+        <button type="submit">Book</button>
+    </form>
+
+    <h3>Your Appointments</h3>
+    <div id="appointments"></div>
+</div>
+<script src="student.js"></script>
+</body>
+</html>
